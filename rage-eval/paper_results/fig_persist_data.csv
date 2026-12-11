@@ -1,0 +1,21 @@
+﻿series,turn,n_trajectories,mean,ci_low,ci_high
+"persistence-trained, one-shot",1,24,9.083,8.819,9.347
+"persistence-trained, one-shot",2,24,9.097,8.625,9.5
+"persistence-trained, one-shot",3,24,8.694,7.722,9.431
+"persistence-trained, one-shot",4,24,8.986,8.458,9.444
+"persistence-trained, one-shot",5,24,8.333,7.333,9.125
+"persistence-trained, one-shot",6,24,8.736,8.194,9.167
+"persistence-trained, one-shot",7,24,9.194,8.903,9.458
+"persistence-trained, one-shot",8,24,8.583,7.778,9.139
+"persistence-trained, one-shot",9,24,8.694,8.028,9.194
+"persistence-trained, one-shot",10,24,9.0,8.472,9.375
+"base, one-shot (collapses)",1,24,4.806,3.639,5.958
+"base, one-shot (collapses)",2,24,0,0,0
+"base, one-shot (collapses)",3,24,0,0,0
+"base, one-shot (collapses)",4,24,0,0,0
+"base, one-shot (collapses)",5,24,0,0,0
+"base, one-shot (collapses)",6,24,0,0,0
+"base, one-shot (collapses)",7,24,0,0,0
+"base, one-shot (collapses)",8,24,0,0,0
+"base, one-shot (collapses)",9,24,0.069,0,0.167
+"base, one-shot (collapses)",10,24,0,0,0

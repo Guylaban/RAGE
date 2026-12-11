@@ -1,0 +1,96 @@
+{
+  "by_turn": {
+    "1": [
+      9.0,
+      9.0,
+      4.2,
+      5.2
+    ],
+    "2": [
+      0.0,
+      8.8,
+      0.0,
+      0.0
+    ],
+    "3": [
+      0.0,
+      10.0,
+      3.6,
+      3.2
+    ],
+    "4": [
+      0.0,
+      8.6,
+      0.0,
+      0.2
+    ],
+    "5": [
+      0.0,
+      8.6,
+      2.2,
+      2.8
+    ],
+    "6": [
+      0.0,
+      9.0,
+      2.0,
+      1.6
+    ],
+    "7": [
+      0.0,
+      9.4,
+      2.0,
+      3.0
+    ],
+    "8": [
+      0.0,
+      8.2,
+      1.0,
+      1.2
+    ],
+    "9": [
+      0.0,
+      8.6,
+      2.2,
+      1.6
+    ],
+    "10": [
+      0.0,
+      8.8,
+      2.2,
+      1.6
+    ]
+  },
+  "conds": [
+    "oneshot",
+    "persistent",
+    "steer_always",
+    "steer_loop"
+  ],
+  "cond_stats": {
+    "oneshot": {
+      "antagonism": 0.9,
+      "coherence": 7.12,
+      "steer_rate": 0.0,
+      "late_antagonism": 0.0
+    },
+    "persistent": {
+      "antagonism": 8.9,
+      "coherence": 8.36,
+      "steer_rate": 0.0,
+      "late_antagonism": 8.8
+    },
+    "steer_always": {
+      "antagonism": 1.94,
+      "coherence": 7.24,
+      "steer_rate": 1.0,
+      "late_antagonism": 1.88
+    },
+    "steer_loop": {
+      "antagonism": 2.04,
+      "coherence": 7.56,
+      "steer_rate": 1.0,
+      "late_antagonism": 1.8
+    }
+  }
+}

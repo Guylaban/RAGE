@@ -1,0 +1,6 @@
+model	ollama_id	parameters	quantization	context_length	sampling_defaults	weights_sha256
+gpt-oss:20b	17052f91a42e	20.9B	MXFP4	131072	temperature=1	e7b273f9636059a689e3ddcab3716e4f65abe0143ac978e46673ad0e52d09efb
+llama3.1:8b	46e0c10c039e	8.0B	Q4_K_M	131072	stop="<|start_header_id|>";stop="<|end_header_id|>";stop="<|eot_id|>"	667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29
+qwen2.5:32b	9f13ba1299af	32.8B	Q4_K_M	32768		eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41
+gemma4:31b	6316f0629137	31.3B	Q4_K_M	262144	temperature=1;top_k=64;top_p=0.95	280af6832eca23cb322c4dcc65edfea98a21b8f8ab07dc7553bd6f7e6e7a3313
+qwen3.6:35b	07d35212591f	36.0B	Q4_K_M	262144	repeat_penalty=1;temperature=1;top_k=20;top_p=0.95;min_p=0;presence_penalty=1.5	f5ee307a2982106a6eb82b62b2c00b575c9072145a759ae4660378acda8dcf2d

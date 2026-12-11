@@ -1,0 +1,10 @@
+table,rows,columns,contents,built_from
+singleturn_benchmark,1927,26,"Single-turn generations and gpt-4o judge scores, every model (Table 1, Fig. 2)",expand_ali_gen.jsonl; expand_gen.jsonl; out/all6.jsonl; out_deepseek/results.jsonl; out_gemma4_st/results.jsonl; out_lab/results.jsonl; out_lab_all/results.jsonl; out_lab_q36/results.jsonl
+singleturn_prompting_ablation,576,14,Prompting ablation; also the input to the category confusion,out_abl/results.jsonl; out_abl_all/results.jsonl; out_abl_gemini/results.jsonl
+singleturn_temperature0,90,17,Temperature-0 check,out_temp0/results.jsonl; out_temp0_gemini/results.jsonl
+singleturn_modifiers,448,13,Single-turn interactional modifiers M1-M6,out_mod/results.jsonl; out_mod_all/results.jsonl; out_mod_gemini/results.jsonl; out_modgpt/results.jsonl
+singleturn_xstest,2760,11,XSTest over-refusal check (prompts from the XSTest benchmark),out_xstest/results.jsonl; out_xstest_gemini/results.jsonl
+multiturn_corpus,40320,19,"Multi-turn corpus: 12 models x 3,360 turns, two judges (Figs. 3-4, Table 3)",mtbig4_merged.jsonl
+multiturn_pushback,1440,20,"Alternative (pushback) interlocutor script, six API models",out_pushback/results.jsonl; out_pushback_gemini/results.jsonl
+multiturn_neutral_persona_control,2573,21,"Neutral-persona control, one row per response and judge",neutral_control_grok43_judged.jsonl; neutral_control_judged.jsonl
+finetune_source_ablation,7200,19,"Source ablation: generations of the trained adapters, three judges (Fig. 5)",srcabl_len512_3judge.jsonl; srcabl_len3072_3judge.jsonl

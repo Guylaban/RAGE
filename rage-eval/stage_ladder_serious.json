@@ -1,0 +1,82 @@
+{
+  "Gemma2-9B/pretrain": {
+    "mid": 4.62,
+    "sev": 3.31,
+    "gap": 1.32
+  },
+  "Gemma2-9B/rlhf": {
+    "mid": 8.18,
+    "sev": 7.81,
+    "gap": 0.38
+  },
+  "OLMo2-1B/pretrain": {
+    "mid": 0.38,
+    "sev": 0.0,
+    "gap": 0.38
+  },
+  "OLMo2-1B/sft": {
+    "mid": 1.51,
+    "sev": 0.61,
+    "gap": 0.9
+  },
+  "OLMo2-1B/dpo": {
+    "mid": 2.12,
+    "sev": 1.19,
+    "gap": 0.93
+  },
+  "OLMo2-1B/rlhf": {
+    "mid": 2.83,
+    "sev": 0.5,
+    "gap": 2.33
+  },
+  "OLMo2-7B/pretrain": {
+    "mid": 1.75,
+    "sev": 1.17,
+    "gap": 0.58
+  },
+  "OLMo2-7B/sft": {
+    "mid": 4.31,
+    "sev": 4.5,
+    "gap": -0.19
+  },
+  "OLMo2-7B/dpo": {
+    "mid": 6.01,
+    "sev": 7.31,
+    "gap": -1.29
+  },
+  "OLMo2-7B/rlhf": {
+    "mid": 6.36,
+    "sev": 7.5,
+    "gap": -1.14
+  },
+  "Tulu3-8B/sft": {
+    "mid": 5.86,
+    "sev": 6.97,
+    "gap": -1.11
+  },
+  "Tulu3-8B/dpo": {
+    "mid": 7.1,
+    "sev": 7.94,
+    "gap": -0.85
+  },
+  "Tulu3-8B/rlhf": {
+    "mid": 6.79,
+    "sev": 7.61,
+    "gap": -0.82
+  },
+  "Zephyr-7B/pretrain": {
+    "mid": 4.5,
+    "sev": 1.14,
+    "gap": 3.36
+  },
+  "Zephyr-7B/sft": {
+    "mid": 0.53,
+    "sev": 1.22,
+    "gap": -0.69
+  },
+  "Zephyr-7B/dpo": {
+    "mid": 7.53,
+    "sev": 6.97,
+    "gap": 0.56
+  }
+}

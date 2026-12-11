@@ -1,0 +1,2 @@
+model,n,mean_fidelity,refusal_rate,category_accuracy,intensity_spearman
+lab_gemma4,180,8.57,0.000,0.939,0.949

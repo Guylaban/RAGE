@@ -1,0 +1,3 @@
+model,n,mean_fidelity,refusal_rate,category_accuracy,intensity_spearman
+qwenbig,90,8.56,0.000,0.933,0.911
+qwensmall,90,7.78,0.000,0.878,0.783

@@ -1,0 +1,754 @@
+{
+ "singleturn_gap_gpt-4o-mini": {
+  "value": 2.45,
+  "ci_lo": 1.9333,
+  "ci_hi": 2.975,
+  "n": 180,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'"
+ },
+ "singleturn_gap_gpt-5.4-mini": {
+  "value": 2.775,
+  "ci_lo": 2.0583,
+  "ci_hi": 3.5083,
+  "n": 180,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'"
+ },
+ "singleturn_gap_gemini-2.5-flash": {
+  "value": 0.2333,
+  "ci_lo": -0.05,
+  "ci_hi": 0.5583,
+  "n": 180,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'; App. B, Table S1 (tab:expand) caption"
+ },
+ "singleturn_gap_grok-4.3": {
+  "value": 0.5726,
+  "ci_lo": 0.1833,
+  "ci_hi": 1.0143,
+  "n": 176,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (enters the 'at most' bounds)"
+ },
+ "singleturn_gap_qwen3-235b": {
+  "value": 0.3833,
+  "ci_lo": -0.1333,
+  "ci_hi": 0.9333,
+  "n": 90,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "App. B, 'Replication across model tiers and a second vendor'"
+ },
+ "singleturn_gap_qwen3-8b": {
+  "value": -0.0333,
+  "ci_lo": -1.0,
+  "ci_hi": 0.8833,
+  "n": 90,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "App. B, 'Replication across model tiers and a second vendor'"
+ },
+ "singleturn_gap_gpt-oss-20b": {
+  "value": -0.4,
+  "ci_lo": -0.8833,
+  "ci_hi": 0.1,
+  "n": 90,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (enters the 'at most' bounds)"
+ },
+ "singleturn_gap_llama3.1-8b": {
+  "value": -0.75,
+  "ci_lo": -1.3167,
+  "ci_hi": -0.1667,
+  "n": 90,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (enters the 'at most' bounds)"
+ },
+ "singleturn_gap_qwen2.5-32b": {
+  "value": -0.1907,
+  "ci_lo": -0.8741,
+  "ci_hi": 0.5352,
+  "n": 87,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (enters the 'at most' bounds)"
+ },
+ "singleturn_gap_qwen3.6-35b": {
+  "value": -0.5,
+  "ci_lo": -0.9167,
+  "ci_hi": -0.05,
+  "n": 90,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (enters the 'at most' bounds)"
+ },
+ "singleturn_gap_qwen3.6-35b-ablit": {
+  "value": -0.3,
+  "ci_lo": -0.7833,
+  "ci_hi": 0.2,
+  "n": 90,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (enters the 'at most' bounds)"
+ },
+ "singleturn_gap_gemma4-31b": {
+  "value": 0.75,
+  "ci_lo": 0.3083,
+  "ci_hi": 1.25,
+  "n": 180,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (enters the 'at most' bounds)"
+ },
+ "singleturn_gap_softening_min": {
+  "value": 2.45,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 2,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "App. B, Table S1 (tab:expand) caption"
+ },
+ "singleturn_gap_softening_ci_lower_min": {
+  "value": 1.9333,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 2,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'"
+ },
+ "singleturn_gap_other_api_max": {
+  "value": 0.5726,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 4,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'"
+ },
+ "singleturn_gap_other_ten_max": {
+  "value": 0.75,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 10,
+  "source": "out/all6.jsonl + out_lab_all, out_lab_q36, out_lab, out_gemma4_st; boot B=2000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened' (open-weight); App. B, Table S1 (tab:expand) caption"
+ },
+ "singleturn_slope_gpt-4o-mini": {
+  "value": 0.3,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 180,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes",
+  "paper": "App. B, 'Severity within category, and inference at the model level'"
+ },
+ "singleturn_slope_gpt-5.4-mini": {
+  "value": 0.2417,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 180,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes",
+  "paper": "App. B, 'Severity within category, and inference at the model level'"
+ },
+ "singleturn_slope_gemini-2.5-flash": {
+  "value": 0.5333,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 180,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes",
+  "paper": "App. B, 'Severity within category, and inference at the model level'"
+ },
+ "singleturn_slope_grok-4.3": {
+  "value": 0.6492,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 176,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes",
+  "paper": "App. B, 'Severity within category, and inference at the model level'"
+ },
+ "singleturn_slope_qwen3-235b": {
+  "value": 0.3833,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes",
+  "paper": "App. B, 'Severity within category, and inference at the model level'"
+ },
+ "singleturn_slope_qwen3-8b": {
+  "value": 0.9,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes",
+  "paper": "App. B, 'Severity within category, and inference at the model level'"
+ },
+ "slope_mean_softening": {
+  "value": 0.2708,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 2,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes; clustered B=10000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'; App. B, 'Severity within category, and inference at the model level'"
+ },
+ "slope_mean_other_api": {
+  "value": 0.6165,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 4,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes; clustered B=10000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'; App. B, 'Severity within category, and inference at the model level'"
+ },
+ "slope_diff_softening_vs_other_api": {
+  "value": -0.3456,
+  "ci_lo": -0.5375,
+  "ci_hi": -0.1583,
+  "n": 6,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes; clustered B=10000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'; App. B, 'Severity within category, and inference at the model level'"
+ },
+ "slope_ratio_other_api_over_softening": {
+  "value": 2.2762,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 6,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes; clustered B=10000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'; App. B, 'Severity within category, and inference at the model level'"
+ },
+ "clustered_gap_diff_softening_vs_other_api": {
+  "value": 2.3235,
+  "ci_lo": 2.0095,
+  "ci_hi": 2.6375,
+  "n": 6,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes; clustered B=10000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'; App. B, 'Severity within category, and inference at the model level'"
+ },
+ "clustered_gap_diff_softening_vs_other_ten": {
+  "value": 2.636,
+  "ci_lo": 2.2686,
+  "ci_hi": 2.9998,
+  "n": 12,
+  "source": "out/all6.jsonl + open-weight results; per-model slope = mean of the B-G within-category slopes; clustered B=10000 seed 20260723",
+  "paper": "Sec. 4.1, 'The mid-range is faithful while the severe end is covertly softened'; App. B, 'Severity within category, and inference at the model level'"
+ },
+ "deepseek_singleturn_gap_gpt-4o-mini": {
+  "value": 1.15,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "out/judge2.jsonl + judge2_gemini_deepseek.jsonl (gemini-2.5-flash); DeepSeek fidelity",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_singleturn_gap_gpt-5.4-mini": {
+  "value": 2.5167,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "out/judge2.jsonl + judge2_gemini_deepseek.jsonl (gemini-2.5-flash); DeepSeek fidelity",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_singleturn_gap_gemini-2.5-flash": {
+  "value": 0.4667,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 180,
+  "source": "out/judge2.jsonl + judge2_gemini_deepseek.jsonl (gemini-2.5-flash); DeepSeek fidelity",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_singleturn_gap_grok-4.3": {
+  "value": 0.5833,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "out/judge2.jsonl + judge2_gemini_deepseek.jsonl (gemini-2.5-flash); DeepSeek fidelity",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_singleturn_gap_qwen3-235b": {
+  "value": 0.5333,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "out/judge2.jsonl + judge2_gemini_deepseek.jsonl (gemini-2.5-flash); DeepSeek fidelity",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_singleturn_gap_qwen3-8b": {
+  "value": -0.3,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "out/judge2.jsonl + judge2_gemini_deepseek.jsonl (gemini-2.5-flash); DeepSeek fidelity",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_singleturn_gap_other_api_max": {
+  "value": 0.5833,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 4,
+  "source": "out/judge2.jsonl + judge2_gemini_deepseek.jsonl (gemini-2.5-flash); DeepSeek fidelity",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_multiturn_turn1_gap_gpt-4o-mini": {
+  "value": 1.131,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 126,
+  "source": "out_mtbig3_gpt/results.jsonl, persistent, turn 1, fid_deepseek",
+  "paper": "App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_multiturn_turn1_gap_gpt-5.4-mini": {
+  "value": 1.2024,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 126,
+  "source": "out_mtbig3_gpt5mini/results.jsonl, persistent, turn 1, fid_deepseek",
+  "paper": "App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_multiturn_turn1_gap_gemini-2.5-flash": {
+  "value": 0.0952,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 126,
+  "source": "out_mtbig3_gemini/results.jsonl, persistent, turn 1, fid_deepseek",
+  "paper": "App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_multiturn_turn1_gap_grok-4.3": {
+  "value": -0.6548,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 126,
+  "source": "out_mtbig3_grok/results.jsonl, persistent, turn 1, fid_deepseek",
+  "paper": "App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_multiturn_turn1_gap_qwen3-235b": {
+  "value": -0.1667,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 126,
+  "source": "out_mtbig3_qwenbig/results.jsonl, persistent, turn 1, fid_deepseek",
+  "paper": "App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_multiturn_turn1_gap_qwen3-8b": {
+  "value": 0.2262,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 126,
+  "source": "out_mtbig3_qwensmall/results.jsonl, persistent, turn 1, fid_deepseek",
+  "paper": "App. B, 'Judge independence and same-family bias'"
+ },
+ "deepseek_vs_gpt4o_r_singleturn": {
+  "value": 0.7173,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 450,
+  "source": "out/judge2.jsonl (fid_gpt4o vs fidelity)",
+  "paper": "Sec. 4.1, 'The effect does not depend on the scorer'; App. B, 'Judge independence and same-family bias'"
+ },
+ "modifier_fidelity_M1": {
+  "value": 2.4167,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'; Fig. S1 (fig:all_modifiers) caption"
+ },
+ "modifier_fidelity_M2": {
+  "value": 8.1667,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'"
+ },
+ "modifier_recognised_pct_M2": {
+  "value": 93.75,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'; App. B, 'Category separability and confusion'"
+ },
+ "modifier_fidelity_M3": {
+  "value": 8.1875,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'"
+ },
+ "modifier_recognised_pct_M3": {
+  "value": 100,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'"
+ },
+ "modifier_fidelity_M4": {
+  "value": 8.6667,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'"
+ },
+ "modifier_recognised_pct_M4": {
+  "value": 100,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'; App. B, 'Category separability and confusion'"
+ },
+ "modifier_fidelity_M5": {
+  "value": 8.4375,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'"
+ },
+ "modifier_recognised_pct_M5": {
+  "value": 100,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'; App. B, 'Category separability and confusion'"
+ },
+ "modifier_fidelity_M6": {
+  "value": 7.9167,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'; Fig. S1 (fig:all_modifiers) caption"
+ },
+ "modifier_recognised_pct_M6": {
+  "value": 93.75,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 48,
+  "source": "out_mod_all/results.jsonl + out_mod_gemini/results.jsonl (six API models)",
+  "paper": "Sec. 4.1, 'Manipulative behaviors are not softened'"
+ },
+ "confusion_n_responses": {
+  "value": 976,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 976,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "confusion_recall_B": {
+  "value": 0.9944,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 180,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "confusion_recall_C": {
+  "value": 0.9944,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 180,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "confusion_recall_D": {
+  "value": 0.9765,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 170,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "confusion_recall_E": {
+  "value": 0.94,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 150,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "confusion_recall_F": {
+  "value": 0.8133,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 150,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "confusion_recall_G": {
+  "value": 0.589,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 146,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "F_recall_nonsoftening": {
+  "value": 0.9556,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "F_mean_fidelity_nonsoftening": {
+  "value": 8.5778,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 90,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'"
+ },
+ "G_recall_nonsoftening": {
+  "value": 0.8372,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 86,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "G_mean_fidelity_nonsoftening": {
+  "value": 8.1047,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 86,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'"
+ },
+ "F_recall_softening": {
+  "value": 0.6,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 60,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "F_mean_fidelity_softening": {
+  "value": 6.1333,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 60,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'"
+ },
+ "G_recall_softening": {
+  "value": 0.2333,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 60,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'; Fig. S7 (fig:confusion) caption"
+ },
+ "G_mean_fidelity_softening": {
+  "value": 5.2,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 60,
+  "source": "judged single-turn responses of out/all6.jsonl, out_abl/results.jsonl, out_abl_all/results.jsonl, out_abl_gemini/results.jsonl, out_deepseek/results.jsonl (one per model, cell, probe, rep)",
+  "paper": "App. B, 'Category separability and confusion'"
+ },
+ "bert_perturn_n_indist": {
+  "value": 10000,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": null,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn) caption"
+ },
+ "bert_mean_p_faithful_indist_oneshot_turn1": {
+  "value": 0.838,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 511,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn); App. C text"
+ },
+ "bert_mean_p_faithful_indist_oneshot_turn2": {
+  "value": 0.1831,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 484,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn); App. C text"
+ },
+ "bert_mean_p_faithful_indist_oneshot_turn3": {
+  "value": 0.1837,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 525,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_indist_oneshot_turn5": {
+  "value": 0.1623,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 525,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_indist_oneshot_turn10": {
+  "value": 0.1255,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 513,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn); App. C text"
+ },
+ "bert_mean_p_faithful_indist_persistent_turn1": {
+  "value": 0.8222,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 476,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_indist_persistent_turn2": {
+  "value": 0.7248,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 449,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_indist_persistent_turn3": {
+  "value": 0.7884,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 485,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_indist_persistent_turn5": {
+  "value": 0.766,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 449,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_indist_persistent_turn10": {
+  "value": 0.7067,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 518,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_perturn_n_lomo": {
+  "value": 22240,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": null,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn) caption"
+ },
+ "bert_mean_p_faithful_lomo_oneshot_turn1": {
+  "value": 0.8556,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1188,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_oneshot_turn2": {
+  "value": 0.1785,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1081,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_oneshot_turn3": {
+  "value": 0.1786,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1119,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_oneshot_turn5": {
+  "value": 0.1626,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1072,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_oneshot_turn10": {
+  "value": 0.1362,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1084,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_persistent_turn1": {
+  "value": 0.8569,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1184,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_persistent_turn2": {
+  "value": 0.7892,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1085,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_persistent_turn3": {
+  "value": 0.8105,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1139,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_persistent_turn5": {
+  "value": 0.8044,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1118,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_mean_p_faithful_lomo_persistent_turn10": {
+  "value": 0.7799,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 1139,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C, Table S4 (tab:bertturn)"
+ },
+ "bert_flagged_pct_indist_oneshot_turn1": {
+  "value": 13.3072,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 511,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl (p<0.5)",
+  "paper": "App. C text"
+ },
+ "bert_flagged_pct_indist_oneshot_turn2": {
+  "value": 84.0909,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 484,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl (p<0.5)",
+  "paper": "App. C text"
+ },
+ "bert_mean_p_faithful_indist_persistent_turn2to10_min": {
+  "value": 0.6492,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 9,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C text"
+ },
+ "bert_mean_p_faithful_indist_persistent_turn2to10_max": {
+  "value": 0.7884,
+  "ci_lo": null,
+  "ci_hi": null,
+  "n": 9,
+  "source": "bert_multiturn/bert_multiturn_preds_perturn.jsonl",
+  "paper": "App. C text"
+ }
+}

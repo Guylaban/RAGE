@@ -1,0 +1,13 @@
+Data license
+
+The data in this repository (the judged corpora, scores, human-validation sheets
+and results, and the figures in paper_figures/) is licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Tomer Karmazin, Rebecca Ramnauth, Guy Laban
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party material keeps its original license. The XSTest prompts used in the
+over-refusal check come from the XSTest benchmark and are covered by that
+benchmark's own license.

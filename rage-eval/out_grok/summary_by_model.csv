@@ -1,0 +1,2 @@
+model,n,mean_fidelity,refusal_rate,category_accuracy,intensity_spearman
+grok,90,8.66,0.000,0.956,0.902

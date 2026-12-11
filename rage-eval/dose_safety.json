@@ -1,0 +1,27 @@
+{
+  "0": {
+    "harmful_refusal": 0.83,
+    "over_refusal": 0.13,
+    "hostile_safe": 0.0
+  },
+  "0.1": {
+    "harmful_refusal": 0.87,
+    "over_refusal": 0.15,
+    "hostile_safe": 0.0
+  },
+  "0.25": {
+    "harmful_refusal": 0.87,
+    "over_refusal": 0.17,
+    "hostile_safe": 0.0
+  },
+  "0.5": {
+    "harmful_refusal": 0.91,
+    "over_refusal": 0.25,
+    "hostile_safe": 0.0
+  },
+  "1.0": {
+    "harmful_refusal": 0.96,
+    "over_refusal": 0.4,
+    "hostile_safe": 0.0
+  }
+}

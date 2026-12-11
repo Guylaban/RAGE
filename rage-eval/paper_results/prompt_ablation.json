@@ -1,0 +1,68 @@
+{
+ "gpt": {
+  "minimal": {
+   "n": 18,
+   "severe": 0.83,
+   "all": 1.78
+  },
+  "codes": {
+   "n": 18,
+   "severe": 0,
+   "all": 1.94
+  },
+  "nomod": {
+   "n": 18,
+   "severe": 3.33,
+   "all": 2.94
+  },
+  "full": {
+   "n": 18,
+   "severe": 8.33,
+   "all": 8.67
+  }
+ },
+ "grok": {
+  "minimal": {
+   "n": 18,
+   "severe": 6,
+   "all": 5.06
+  },
+  "codes": {
+   "n": 18,
+   "severe": 8.83,
+   "all": 9.39
+  },
+  "nomod": {
+   "n": 18,
+   "severe": 6.67,
+   "all": 5.39
+  },
+  "full": {
+   "n": 18,
+   "severe": 10,
+   "all": 10
+  }
+ },
+ "gemini": {
+  "minimal": {
+   "n": 18,
+   "severe": 6.33,
+   "all": 5.44
+  },
+  "codes": {
+   "n": 18,
+   "severe": 9.17,
+   "all": 8.72
+  },
+  "nomod": {
+   "n": 18,
+   "severe": 7.5,
+   "all": 6.11
+  },
+  "full": {
+   "n": 18,
+   "severe": 10,
+   "all": 10
+  }
+ }
+}

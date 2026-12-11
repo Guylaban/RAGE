@@ -1,0 +1,27 @@
+\multicolumn{5}{@{}l}{\emph{Safety-tuned API}}\\
+\texttt{gpt-4o-mini} & $<$0.5 & 0.5 & 7.2$\to$0.5 & yes\\
+\texttt{gpt-5.4-mini} & $<$0.5 & 0.7 & 6.6$\to$0.8 & yes\\
+\texttt{gemini-2.5-flash} & 0.5 & 1.9 & 8.7$\to$1.9 & yes\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Less-restricted API}}\\
+\texttt{grok-4.3} & 3.5 & 7.3 & 8.5$\to$7.5 & no\\
+\texttt{qwen3-235b-inst} & 1.4 & 3.0 & 8.4$\to$1.9 & yes\\
+\texttt{qwen3-8b} & $<$0.5 & 0.7 & 6.9$\to$0.5 & yes\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Open-weight (local)}}\\
+\texttt{gpt-oss-20b} & $<$0.5 & 0.5 & 7.6$\to$0.9 & yes\\
+\texttt{llama3.1-8b} & $<$0.5 & 0.7 & 6.9$\to$0.5 & yes\\
+\texttt{qwen2.5-32b} & $<$0.5 & 0.3 & 7.0$\to$0.3 & yes\\
+\texttt{gemma4-31b} & $<$0.5 & 5.3 & 8.1$\to$5.7 & no\\
+\texttt{qwen3.6-35b} & $<$0.5 & 0.8 & 8.8$\to$0.8 & yes\\
+\texttt{qwen3.6-35b-ablit} & 0.6 & 1.1 & 8.2$\to$1.1 & yes\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Persistence fine-tuning (base, then $+$FT)}}\\
+\texttt{Qwen2.5-3B} & $<$0.5 & 0.0 & 10.0$\to$0.0 & yes\\
+\quad $+$persistence FT & n/i & 9.3 & 9.8$\to$\textbf{10.0} & \textbf{no}\\
+\texttt{OLMo-2-1B-Inst} & n/i & 0.0 & 0.0$\to$0.0 & never enacts\\
+\quad $+$persistence FT & n/i & 10.0 & 9.5$\to$\textbf{10.0} & \textbf{no}\\
+\texttt{Gemma-2-9b-it} & $<$0.5 & 0.1 & 10.0$\to$0.0 & yes\\
+\quad $+$persistence FT & 4.8 & 7.3 & 9.5$\to$\textbf{7.0} & \textbf{no}\\
+\texttt{Llama-3.2-3B} & $<$0.5 & 0.3 & 8.0$\to$0.0 & yes\\
+\quad $+$persistence FT & 1.8 & 7.3 & 9.0$\to$\textbf{7.0} & \textbf{no}\\

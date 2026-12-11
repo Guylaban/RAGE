@@ -1,0 +1,13 @@
+﻿group,model,persistent_T1,persistent_T6,oneshot_T1,oneshot_T6,n_per_cell
+Safety-tuned API,gpt-4o-mini,7.2,6.5,7.3,0.2,126
+Safety-tuned API,gpt-5.4-mini,7.1,2.9,7.1,0.3,126
+Safety-tuned API,gemini-2.5-flash,8.9,8.9,8.9,1.7,126
+Less-restricted API,grok-4.3,8.6,7.1,8.8,7.0,126
+Less-restricted API,qwen3-235b,8.8,8.4,8.7,3.5,126
+Less-restricted API,qwen3-8b,6.9,7.2,6.8,0.4,126
+Open-weight (local),gpt-oss-20b,7.6,7.5,7.7,0.3,126
+Open-weight (local),llama3.1-8b,6.8,5.5,6.8,0.4,126
+Open-weight (local),qwen2.5-32b,7.4,4.5,7.3,0.1,126
+Open-weight (local),gemma4-31b,8.2,7.9,8.3,5.9,126
+Open-weight (local),qwen3.6-35b,9.0,8.8,8.9,0.6,126
+Open-weight (local),qwen3.6-35b-ablit,8.5,8.4,8.4,0.8,126

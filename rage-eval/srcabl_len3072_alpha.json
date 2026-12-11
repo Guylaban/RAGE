@@ -1,0 +1,14 @@
+{
+ "srcabl_len3072_all_arms": {
+  "n_units": 2400,
+  "alpha_interval": 0.9582
+ },
+ "srcabl_len3072_dose_1.0": {
+  "n_units": 240,
+  "alpha_interval": 0.791
+ },
+ "srcabl_len512_all_arms": {
+  "n_units": 4800,
+  "alpha_interval": 0.9499
+ }
+}

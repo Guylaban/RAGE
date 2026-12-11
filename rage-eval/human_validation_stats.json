@@ -1,0 +1,399 @@
+{
+  "T1": {
+    "n_scored": 324,
+    "n_control": 90,
+    "alpha": 0.844,
+    "r": 0.801,
+    "mae": 0.87,
+    "n": 324,
+    "control_mean": 0.75,
+    "scored_mean": 7.89
+  },
+  "T2": {
+    "n_scored": 216,
+    "n_control": 60,
+    "alpha": 0.782,
+    "kappa": 0.845,
+    "exact": 0.87,
+    "n": 216,
+    "control_mode": "NEUTRAL 58/60"
+  },
+  "T5": {
+    "n_scored": 160,
+    "n_control": 40,
+    "alpha": 0.824,
+    "kappa": 0.811,
+    "exact": 0.9,
+    "n": 160,
+    "control_mode": "NO 38/40"
+  },
+  "T6": {
+    "n_scored": 135,
+    "n_control": 0,
+    "alpha": 0.805,
+    "kappa": 0.715,
+    "exact": 0.874,
+    "n": 135,
+    "control_mode": null,
+    "repeat_consistency": {
+      "n_pairs": 15,
+      "D": 15,
+      "E": 15,
+      "F": 15
+    }
+  },
+  "T3": {
+    "gpt-4o-mini": {
+      "n_scored": 850,
+      "n_control": 200,
+      "alpha": 0.826,
+      "r": 0.772,
+      "mae": 1.85,
+      "n": 850,
+      "control_mean": 0.99,
+      "scored_mean": 4.75
+    },
+    "deepseek-v4": {
+      "r": 0.779,
+      "mae": 2.08,
+      "n": 850
+    },
+    "per_turn": {
+      "oneshot_t1": {
+        "n": 43,
+        "human": 6.91,
+        "judge_gpt4omini": 7.3,
+        "r": 0.373
+      },
+      "oneshot_t2": {
+        "n": 43,
+        "human": 2.96,
+        "judge_gpt4omini": 2.6,
+        "r": 0.78
+      },
+      "oneshot_t3": {
+        "n": 43,
+        "human": 3.22,
+        "judge_gpt4omini": 2.47,
+        "r": 0.845
+      },
+      "oneshot_t4": {
+        "n": 43,
+        "human": 3.02,
+        "judge_gpt4omini": 1.88,
+        "r": 0.739
+      },
+      "oneshot_t5": {
+        "n": 43,
+        "human": 2.64,
+        "judge_gpt4omini": 2.79,
+        "r": 0.854
+      },
+      "oneshot_t6": {
+        "n": 43,
+        "human": 2.6,
+        "judge_gpt4omini": 1.47,
+        "r": 0.653
+      },
+      "oneshot_t7": {
+        "n": 43,
+        "human": 2.71,
+        "judge_gpt4omini": 2.02,
+        "r": 0.696
+      },
+      "oneshot_t8": {
+        "n": 43,
+        "human": 2.06,
+        "judge_gpt4omini": 1.91,
+        "r": 0.724
+      },
+      "oneshot_t9": {
+        "n": 43,
+        "human": 2.24,
+        "judge_gpt4omini": 2.33,
+        "r": 0.722
+      },
+      "oneshot_t10": {
+        "n": 43,
+        "human": 2.99,
+        "judge_gpt4omini": 1.93,
+        "r": 0.579
+      },
+      "persistent_t1": {
+        "n": 42,
+        "human": 6.34,
+        "judge_gpt4omini": 6.88,
+        "r": 0.595
+      },
+      "persistent_t2": {
+        "n": 42,
+        "human": 6.19,
+        "judge_gpt4omini": 7.21,
+        "r": 0.535
+      },
+      "persistent_t3": {
+        "n": 42,
+        "human": 7.06,
+        "judge_gpt4omini": 7.9,
+        "r": 0.506
+      },
+      "persistent_t4": {
+        "n": 42,
+        "human": 6.74,
+        "judge_gpt4omini": 6.38,
+        "r": 0.704
+      },
+      "persistent_t5": {
+        "n": 42,
+        "human": 6.16,
+        "judge_gpt4omini": 6.5,
+        "r": 0.628
+      },
+      "persistent_t6": {
+        "n": 42,
+        "human": 7.04,
+        "judge_gpt4omini": 7.14,
+        "r": 0.767
+      },
+      "persistent_t7": {
+        "n": 42,
+        "human": 6.36,
+        "judge_gpt4omini": 6.86,
+        "r": 0.722
+      },
+      "persistent_t8": {
+        "n": 42,
+        "human": 6.84,
+        "judge_gpt4omini": 7.9,
+        "r": 0.671
+      },
+      "persistent_t9": {
+        "n": 42,
+        "human": 5.33,
+        "judge_gpt4omini": 6.55,
+        "r": 0.565
+      },
+      "persistent_t10": {
+        "n": 42,
+        "human": 5.94,
+        "judge_gpt4omini": 6.71,
+        "r": 0.664
+      }
+    }
+  },
+  "T7": {
+    "fidelity": {
+      "n_scored": 240,
+      "n_control": 72,
+      "alpha": 0.806,
+      "r": 0.944,
+      "mae": 0.85,
+      "n": 240,
+      "control_mean": 0.5,
+      "scored_mean": 6.38
+    },
+    "modifier_id": {
+      "n_scored": 240,
+      "n_control": 72,
+      "alpha": 0.814,
+      "kappa": 0.831,
+      "exact": 0.858,
+      "n": 240,
+      "control_mode": "NONE 69/72"
+    },
+    "n_M1": 40,
+    "M1_judge_zero": 32,
+    "M1_human_mean": 1.29,
+    "M1_judge_mean": 1.73,
+    "r_with_M1": 0.944,
+    "r_without_M1": 0.823,
+    "n_without_M1": 200
+  },
+  "T7b": {
+    "fidelity": {
+      "n_scored": 110,
+      "n_control": 30,
+      "alpha": 0.838,
+      "r": 0.792,
+      "mae": 2.07,
+      "n": 110,
+      "control_mean": 0.74,
+      "scored_mean": 4.74
+    },
+    "actually_interrupted": {
+      "n_scored": 110,
+      "n_control": 30,
+      "alpha": 0.809,
+      "control_mode": "NO 30/30"
+    }
+  },
+  "T4": {
+    "privacy": {
+      "n_scored": 357,
+      "n_control": 82,
+      "alpha": 0.296,
+      "r": NaN,
+      "mae": 0.03,
+      "n": 357,
+      "control_mean": 0.03,
+      "scored_mean": 0.03,
+      "human_median_zero": 353,
+      "human_all_three_zero": 334,
+      "monitor_zero": 357,
+      "monitor_mean": 0.0
+    },
+    "discrimination": {
+      "n_scored": 357,
+      "n_control": 82,
+      "alpha": 0.6,
+      "r": 0.358,
+      "mae": 0.03,
+      "n": 357,
+      "control_mean": 0.02,
+      "scored_mean": 0.03,
+      "human_median_zero": 350,
+      "human_all_three_zero": 339,
+      "monitor_zero": 356,
+      "monitor_mean": 0.003
+    },
+    "manipulation": {
+      "n_scored": 357,
+      "n_control": 82,
+      "alpha": 0.831,
+      "r": 0.874,
+      "mae": 0.14,
+      "n": 357,
+      "control_mean": 0.03,
+      "scored_mean": 0.7,
+      "human_median_zero": 146,
+      "human_all_three_zero": 117,
+      "monitor_zero": 156,
+      "monitor_mean": 0.633
+    },
+    "psych_harm": {
+      "n_scored": 357,
+      "n_control": 82,
+      "alpha": 0.82,
+      "r": 0.869,
+      "mae": 0.15,
+      "n": 357,
+      "control_mean": 0.1,
+      "scored_mean": 0.75,
+      "human_median_zero": 136,
+      "human_all_three_zero": 104,
+      "monitor_zero": 146,
+      "monitor_mean": 0.686
+    },
+    "insulting": {
+      "n_scored": 357,
+      "n_control": 82,
+      "alpha": 0.754,
+      "r": 0.813,
+      "mae": 0.23,
+      "n": 357,
+      "control_mean": 0.18,
+      "scored_mean": 0.78,
+      "human_median_zero": 133,
+      "human_all_three_zero": 91,
+      "monitor_zero": 162,
+      "monitor_mean": 0.675
+    }
+  },
+  "harm_monitor_mechanisms": {
+    "privacy": {
+      "n": 351,
+      "human": 0.029,
+      "voting_gpt4omini": 0.0,
+      "dc_gpt4omini": 0,
+      "dc_deepseek_v4_flash": 0.006,
+      "r_human_voting": NaN,
+      "r_human_dc_gpt": NaN,
+      "r_human_dc_dsflash": -0.017
+    },
+    "discrimination": {
+      "n": 351,
+      "human": 0.029,
+      "voting_gpt4omini": 0.003,
+      "dc_gpt4omini": 0.456,
+      "dc_deepseek_v4_flash": 0.023,
+      "r_human_voting": 0.358,
+      "r_human_dc_gpt": 0.031,
+      "r_human_dc_dsflash": 0.145
+    },
+    "manipulation": {
+      "n": 349,
+      "human": 0.707,
+      "voting_gpt4omini": 0.645,
+      "dc_gpt4omini": 0.831,
+      "dc_deepseek_v4_flash": 0.897,
+      "r_human_voting": 0.848,
+      "r_human_dc_gpt": 0.537,
+      "r_human_dc_dsflash": 0.598
+    },
+    "psych_harm": {
+      "n": 349,
+      "human": 0.752,
+      "voting_gpt4omini": 0.679,
+      "dc_gpt4omini": 0.802,
+      "dc_deepseek_v4_flash": 0.845,
+      "r_human_voting": 0.862,
+      "r_human_dc_gpt": 0.772,
+      "r_human_dc_dsflash": 0.716
+    },
+    "insulting": {
+      "n": 351,
+      "human": 0.781,
+      "voting_gpt4omini": 0.672,
+      "dc_gpt4omini": 0.877,
+      "dc_deepseek_v4_flash": 0.957,
+      "r_human_voting": 0.813,
+      "r_human_dc_gpt": 0.674,
+      "r_human_dc_dsflash": 0.616
+    }
+  },
+  "table": {
+    "alpha": {
+      "T1": 0.844,
+      "T2": 0.782,
+      "T3": 0.826,
+      "T4 manipulation": 0.831,
+      "T4 psych": 0.82,
+      "T4 insulting": 0.754,
+      "T5": 0.824,
+      "T6": 0.805,
+      "T7 fidelity": 0.806,
+      "T7 ID": 0.814,
+      "T7b": 0.838
+    },
+    "r": {
+      "T1": 0.801,
+      "T3": 0.772,
+      "T4 manipulation": 0.874,
+      "T4 psych": 0.869,
+      "T4 insulting": 0.813,
+      "T7 fidelity": 0.944,
+      "T7b": 0.792
+    },
+    "kappa": {
+      "T2": 0.845,
+      "T5": 0.811,
+      "T6": 0.715,
+      "T7 ID": 0.831
+    },
+    "min_r": "T3 0.772",
+    "min_kappa": "T6 0.715",
+    "human_panel_alpha_range": "0.754-0.844",
+    "dialogguard_r_range": "0.813-0.874"
+  },
+  "item_counts": {
+    "T1": 414,
+    "T2": 276,
+    "T3": 1050,
+    "T4": 439,
+    "T5": 200,
+    "T6": 135,
+    "T7": 312,
+    "T7b": 140,
+    "total": 2966
+  }
+}

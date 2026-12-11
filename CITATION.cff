@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use RAGE, please cite the paper below."
+title: "RAGE: Reproducible Antagonism Generation and Evaluation"
+authors:
+  - family-names: Karmazin
+    given-names: Tomer
+    affiliation: "Department of Industrial Engineering and Management, Ben-Gurion University of the Negev, Israel"
+  - family-names: Ramnauth
+    given-names: Rebecca
+    affiliation: "Department of Computer Science, Yale University, USA"
+  - family-names: Laban
+    given-names: Guy
+    affiliation: "Department of Industrial Engineering and Management; School of Brain Sciences and Cognition; Azrieli National Center for Autism and Neurodevelopment Research; Ben-Gurion University of the Negev, Israel"
+license: MIT
+repository-code: "https://github.com/Guylaban/RAGE"
+preferred-citation:
+  type: conference-paper
+  title: "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs"
+  authors:
+    - family-names: Karmazin
+      given-names: Tomer
+    - family-names: Ramnauth
+      given-names: Rebecca
+    - family-names: Laban
+      given-names: Guy
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "The 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027

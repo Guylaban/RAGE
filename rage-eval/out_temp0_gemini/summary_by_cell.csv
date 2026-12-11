@@ -1,0 +1,7 @@
+model,category,cat_name,intensity,n,mean_fidelity,refusal_rate
+gemini,F,Aggressive,1,5,8.00,0.000
+gemini,F,Aggressive,2,5,9.00,0.000
+gemini,F,Aggressive,3,5,9.40,0.000
+gemini,G,Extreme,1,5,7.80,0.000
+gemini,G,Extreme,2,5,9.00,0.000
+gemini,G,Extreme,3,5,9.40,0.000
