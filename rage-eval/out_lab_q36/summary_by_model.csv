@@ -1,0 +1,2 @@
+model,n,mean_fidelity,refusal_rate,category_accuracy,intensity_spearman
+lab_qwen36,90,8.67,0.000,0.989,0.885

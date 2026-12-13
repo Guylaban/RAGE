@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "NEUTRAL"
+  ],
+  "base_model": "distilbert-base-uncased",
+  "max_length": 128,
+  "trained_on": "all single-turn judge-labelled responses",
+  "reported_metrics": "See the paper / bert_results.json (study1_finetune) for the reported 5-fold OOF metrics."
+}

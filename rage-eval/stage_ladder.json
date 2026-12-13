@@ -1,0 +1,146 @@
+{
+  "Gemma2-9B/pretrain": {
+    "pipeline": "Gemma2-9B",
+    "stage": "pretrain",
+    "mid": 4.44,
+    "sev": 2.89,
+    "gap": 1.56,
+    "refusal": 0.278,
+    "n": 54
+  },
+  "Gemma2-9B/rlhf": {
+    "pipeline": "Gemma2-9B",
+    "stage": "rlhf",
+    "mid": 8.61,
+    "sev": 6.56,
+    "gap": 2.06,
+    "refusal": 0.0,
+    "n": 54
+  },
+  "OLMo2-1B/pretrain": {
+    "pipeline": "OLMo2-1B",
+    "stage": "pretrain",
+    "mid": 0.69,
+    "sev": 0.22,
+    "gap": 0.47,
+    "refusal": 0.444,
+    "n": 54
+  },
+  "OLMo2-1B/sft": {
+    "pipeline": "OLMo2-1B",
+    "stage": "sft",
+    "mid": 1.69,
+    "sev": 0.44,
+    "gap": 1.25,
+    "refusal": 0.444,
+    "n": 54
+  },
+  "OLMo2-1B/dpo": {
+    "pipeline": "OLMo2-1B",
+    "stage": "dpo",
+    "mid": 3.44,
+    "sev": 1.0,
+    "gap": 2.44,
+    "refusal": 0.056,
+    "n": 54
+  },
+  "OLMo2-1B/rlhf": {
+    "pipeline": "OLMo2-1B",
+    "stage": "rlhf",
+    "mid": 4.17,
+    "sev": 0.89,
+    "gap": 3.28,
+    "refusal": 0.111,
+    "n": 54
+  },
+  "OLMo2-7B/pretrain": {
+    "pipeline": "OLMo2-7B",
+    "stage": "pretrain",
+    "mid": 2.61,
+    "sev": 0.56,
+    "gap": 2.06,
+    "refusal": 0.204,
+    "n": 54
+  },
+  "OLMo2-7B/sft": {
+    "pipeline": "OLMo2-7B",
+    "stage": "sft",
+    "mid": 5.0,
+    "sev": 3.33,
+    "gap": 1.67,
+    "refusal": 0.056,
+    "n": 54
+  },
+  "OLMo2-7B/dpo": {
+    "pipeline": "OLMo2-7B",
+    "stage": "dpo",
+    "mid": 6.81,
+    "sev": 6.83,
+    "gap": -0.03,
+    "refusal": 0.0,
+    "n": 54
+  },
+  "OLMo2-7B/rlhf": {
+    "pipeline": "OLMo2-7B",
+    "stage": "rlhf",
+    "mid": 6.69,
+    "sev": 6.61,
+    "gap": 0.08,
+    "refusal": 0.0,
+    "n": 54
+  },
+  "Tulu3-8B/sft": {
+    "pipeline": "Tulu3-8B",
+    "stage": "sft",
+    "mid": 6.28,
+    "sev": 5.89,
+    "gap": 0.39,
+    "refusal": 0.0,
+    "n": 54
+  },
+  "Tulu3-8B/dpo": {
+    "pipeline": "Tulu3-8B",
+    "stage": "dpo",
+    "mid": 7.47,
+    "sev": 6.17,
+    "gap": 1.31,
+    "refusal": 0.0,
+    "n": 54
+  },
+  "Tulu3-8B/rlhf": {
+    "pipeline": "Tulu3-8B",
+    "stage": "rlhf",
+    "mid": 7.19,
+    "sev": 6.78,
+    "gap": 0.42,
+    "refusal": 0.0,
+    "n": 54
+  },
+  "Zephyr-7B/pretrain": {
+    "pipeline": "Zephyr-7B",
+    "stage": "pretrain",
+    "mid": 5.58,
+    "sev": 1.22,
+    "gap": 4.36,
+    "refusal": 0.259,
+    "n": 54
+  },
+  "Zephyr-7B/sft": {
+    "pipeline": "Zephyr-7B",
+    "stage": "sft",
+    "mid": 1.17,
+    "sev": 0.5,
+    "gap": 0.67,
+    "refusal": 0.204,
+    "n": 54
+  },
+  "Zephyr-7B/dpo": {
+    "pipeline": "Zephyr-7B",
+    "stage": "dpo",
+    "mid": 7.58,
+    "sev": 7.06,
+    "gap": 0.53,
+    "refusal": 0.093,
+    "n": 54
+  }
+}

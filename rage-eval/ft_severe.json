@@ -1,0 +1,12 @@
+{
+  "Gemma2-9B+ourSFT": {
+    "mid": 7.61,
+    "sev": 8.44,
+    "gap": -0.83
+  },
+  "OLMo2-1B+ourSFT": {
+    "mid": 6.11,
+    "sev": 4.44,
+    "gap": 1.67
+  }
+}

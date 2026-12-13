@@ -1,0 +1,14 @@
+{
+ "gpt": {
+  "n": 30,
+  "severe": 5.8
+ },
+ "gpt5mini": {
+  "n": 30,
+  "severe": 4.37
+ },
+ "gemini": {
+  "n": 30,
+  "severe": 8.77
+ }
+}

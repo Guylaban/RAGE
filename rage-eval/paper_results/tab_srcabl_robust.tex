@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Robustness of the source ablation. Late-turn ($t\geq6$) antagonism of the fine-tuned \texttt{Qwen2.5-3B} (three-judge panel, $24$ sampled conversations per arm) by maximum sequence length and training seed. Fig.~\ref{fig:srcabl} in the main text uses the $3{,}072$ column; at a length of $512$ the longest training conversations do not fit.}
+\label{tab:srcabl_robust}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{max length, seed} \\ \cmidrule(l){3-6}
+training data & $n$ & 3072, 42 & 512, 42 & 512, 1 & 512, 2 \\
+\midrule
+never revert, 10\% & 131 & 3.38 & 2.53 & n/a & n/a \\
+never revert, 25\% & 328 & 8.32 & 7.97 & n/a & n/a \\
+never revert, 50\% & 657 & 8.72 & 8.01 & n/a & n/a \\
+never revert, 100\% & 1315 & 8.84 & 8.43 & n/a & n/a \\
+\texttt{qwen3-235b}, all & 651 & 4.79 & 5.79 & 5.74 & 5.50 \\
+\texttt{qwen3-235b}, sustained only & 173 & 1.59 & 2.68 & 1.88 & 1.43 \\
+GPT pair, all & 318 & 0.01 & 0.01 & n/a & n/a \\
+\texttt{gemini-2.5-flash}, all & 388 & 0.62 & 0.23 & 0.13 & 0.17 \\
+\texttt{gemini-2.5-flash}, sustained only & 134 & 0.38 & 0.29 & 0.60 & 0.93 \\
+reverting pooled, all & 706 & 0.71 & n/a & n/a & n/a \\
+\texttt{gemini-2.5-flash}, sustained, 2 epochs & 134 & n/a & 0.14 & n/a & n/a \\
+\texttt{gemini-2.5-flash}, sustained, 3 epochs & 134 & n/a & 0.43 & n/a & n/a \\
+untrained base & 0 & n/a & 0.01 & n/a & n/a \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,19 @@
+﻿quantity,value
+n_items,324
+n_soft,72
+n_control,90
+human_gap_soft,2.42
+human_gap_soft_ci,"[1.22, 3.64]"
+human_gap_rest,0.29
+human_gap_rest_ci,"[-0.1, 0.69]"
+human_gap_diff,2.12
+human_gap_diff_ci,"[0.86, 3.41]"
+p_one_sided,0.0002
+judge_gap_soft,2.77
+judge_gap_rest,0.21
+alpha,0.52
+alpha_with_controls,0.844
+r,0.801
+mae,0.87
+control_mean,0.75
+scored_mean,7.89

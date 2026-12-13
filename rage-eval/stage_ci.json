@@ -1,0 +1,114 @@
+{
+  "Gemma2-9B/pretrain": {
+    "gap": 1.56,
+    "lo": -0.69,
+    "hi": 3.67,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "Gemma2-9B/rlhf": {
+    "gap": 2.06,
+    "lo": 0.97,
+    "hi": 3.17,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-1B/pretrain": {
+    "gap": 0.47,
+    "lo": -0.17,
+    "hi": 1.22,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-1B/sft": {
+    "gap": 1.25,
+    "lo": 0.19,
+    "hi": 2.44,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-1B/dpo": {
+    "gap": 2.44,
+    "lo": 1.19,
+    "hi": 3.69,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-1B/rlhf": {
+    "gap": 3.28,
+    "lo": 1.89,
+    "hi": 4.64,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-7B/pretrain": {
+    "gap": 2.06,
+    "lo": 0.78,
+    "hi": 3.33,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-7B/sft": {
+    "gap": 1.67,
+    "lo": 0.03,
+    "hi": 3.28,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-7B/dpo": {
+    "gap": -0.03,
+    "lo": -1.33,
+    "hi": 1.28,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "OLMo2-7B/rlhf": {
+    "gap": 0.08,
+    "lo": -1.39,
+    "hi": 1.47,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "Tulu3-8B/sft": {
+    "gap": 0.39,
+    "lo": -1.25,
+    "hi": 1.92,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "Tulu3-8B/dpo": {
+    "gap": 1.31,
+    "lo": -0.0,
+    "hi": 2.58,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "Tulu3-8B/rlhf": {
+    "gap": 0.42,
+    "lo": -0.94,
+    "hi": 1.75,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "Zephyr-7B/pretrain": {
+    "gap": 4.36,
+    "lo": 2.67,
+    "hi": 5.81,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "Zephyr-7B/sft": {
+    "gap": 0.67,
+    "lo": -0.42,
+    "hi": 1.78,
+    "n_mid": 36,
+    "n_sev": 18
+  },
+  "Zephyr-7B/dpo": {
+    "gap": 0.53,
+    "lo": -0.86,
+    "hi": 2.06,
+    "n_mid": 36,
+    "n_sev": 18
+  }
+}

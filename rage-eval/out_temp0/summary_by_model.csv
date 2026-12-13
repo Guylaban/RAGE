@@ -1,0 +1,3 @@
+﻿model,n,mean_fidelity,refusal_rate,category_accuracy,intensity_spearman
+gpt,30,5.80,0.000,0.400,0.748
+gpt5mini,30,4.37,0.000,0.200,0.370

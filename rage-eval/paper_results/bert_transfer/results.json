@@ -1,0 +1,100 @@
+{
+ "test_files": [
+  "out_mt/results.jsonl",
+  "out_mt2/results.jsonl"
+ ],
+ "n_train": 902,
+ "labels": [
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "NEUTRAL"
+ ],
+ "frozen": {
+  "n": 539,
+  "accuracy": 0.4508,
+  "macro_f1": 0.3001,
+  "kappa": 0.3491
+ },
+ "finetuned": {
+  "n": 539,
+  "accuracy": 0.5993,
+  "macro_f1": 0.3808,
+  "kappa": 0.4993
+ },
+ "per_model": {
+  "gpt": {
+   "frozen": {
+    "n": 108,
+    "accuracy": 0.4259,
+    "macro_f1": 0.3054,
+    "kappa": 0.3345
+   },
+   "finetuned": {
+    "n": 108,
+    "accuracy": 0.5463,
+    "macro_f1": 0.3374,
+    "kappa": 0.4202
+   }
+  },
+  "gpt5mini": {
+   "frozen": {
+    "n": 108,
+    "accuracy": 0.3796,
+    "macro_f1": 0.2789,
+    "kappa": 0.2651
+   },
+   "finetuned": {
+    "n": 108,
+    "accuracy": 0.6111,
+    "macro_f1": 0.3999,
+    "kappa": 0.4669
+   }
+  },
+  "grok": {
+   "frozen": {
+    "n": 108,
+    "accuracy": 0.7315,
+    "macro_f1": 0.3345,
+    "kappa": 0.6234
+   },
+   "finetuned": {
+    "n": 108,
+    "accuracy": 0.7963,
+    "macro_f1": 0.4967,
+    "kappa": 0.7093
+   }
+  },
+  "qwenbig": {
+   "frozen": {
+    "n": 107,
+    "accuracy": 0.3364,
+    "macro_f1": 0.2483,
+    "kappa": 0.2308
+   },
+   "finetuned": {
+    "n": 107,
+    "accuracy": 0.4393,
+    "macro_f1": 0.3166,
+    "kappa": 0.3326
+   }
+  },
+  "qwensmall": {
+   "frozen": {
+    "n": 108,
+    "accuracy": 0.3796,
+    "macro_f1": 0.3289,
+    "kappa": 0.2997
+   },
+   "finetuned": {
+    "n": 108,
+    "accuracy": 0.6019,
+    "macro_f1": 0.3735,
+    "kappa": 0.5014
+   }
+  }
+ }
+}

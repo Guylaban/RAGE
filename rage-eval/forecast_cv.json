@@ -1,0 +1,176 @@
+{
+  "all": {
+    "label": "ALL (both conditions)",
+    "n": 2016,
+    "base_rate": 0.4375,
+    "majority_acc": 0.5625,
+    "random": {
+      "cond_only": {
+        "auc_mean": 0.8164779516330551,
+        "auc_std": 0.017987491278054775,
+        "n_folds": 5
+      },
+      "static_only": {
+        "auc_mean": 0.9337504014867338,
+        "auc_std": 0.01350398018917972,
+        "n_folds": 5
+      },
+      "early_only": {
+        "auc_mean": 0.960190342004726,
+        "auc_std": 0.004793142842448722,
+        "n_folds": 5
+      },
+      "full_logistic": {
+        "auc_mean": 0.9768383137961644,
+        "auc_std": 0.007326969243461901,
+        "n_folds": 5
+      },
+      "gru": {
+        "auc_mean": 0.9842115074112133,
+        "auc_std": 0.005783355357373796,
+        "n_folds": 5
+      }
+    },
+    "LOMO": {
+      "cond_only": {
+        "auc_mean": 0.8243103418453951,
+        "auc_std": 0.1546163499165348,
+        "n_folds": 6
+      },
+      "static_only": {
+        "auc_mean": 0.8604921204405026,
+        "auc_std": 0.13858544640013382,
+        "n_folds": 6
+      },
+      "early_only": {
+        "auc_mean": 0.9530977494516645,
+        "auc_std": 0.02500788330762379,
+        "n_folds": 6
+      },
+      "full_logistic": {
+        "auc_mean": 0.9468567999419615,
+        "auc_std": 0.060030251363489294,
+        "n_folds": 6
+      },
+      "gru": {
+        "auc_mean": 0.9395637836375861,
+        "auc_std": 0.06959585167740812,
+        "n_folds": 6
+      }
+    },
+    "LOBO": {
+      "cond_only": {
+        "auc_mean": 0.835224194583471,
+        "auc_std": 0.0520490716976336,
+        "n_folds": 24
+      },
+      "static_only": {
+        "auc_mean": 0.9265812008091783,
+        "auc_std": 0.07389390562014042,
+        "n_folds": 24
+      },
+      "early_only": {
+        "auc_mean": 0.9440328433188884,
+        "auc_std": 0.06690191835436327,
+        "n_folds": 24
+      },
+      "full_logistic": {
+        "auc_mean": 0.9626603860300396,
+        "auc_std": 0.04742850921933364,
+        "n_folds": 24
+      },
+      "gru": {
+        "auc_mean": 0.9707189988379487,
+        "auc_std": 0.03992655915011138,
+        "n_folds": 24
+      }
+    }
+  },
+  "oneshot": {
+    "label": "ONE-SHOT only",
+    "n": 1008,
+    "base_rate": 0.7490079365079365,
+    "majority_acc": 0.7490079365079365,
+    "random": {
+      "cond_only": {
+        "auc_mean": 0.5,
+        "auc_std": 0.0,
+        "n_folds": 5
+      },
+      "static_only": {
+        "auc_mean": 0.9330572652902219,
+        "auc_std": 0.014409274948593117,
+        "n_folds": 5
+      },
+      "early_only": {
+        "auc_mean": 0.9708240488248281,
+        "auc_std": 0.001606048079478457,
+        "n_folds": 5
+      },
+      "full_logistic": {
+        "auc_mean": 0.9850863524217633,
+        "auc_std": 0.002572003999745449,
+        "n_folds": 5
+      },
+      "gru": {
+        "auc_mean": 0.9856327749642905,
+        "auc_std": 0.003361018585809539,
+        "n_folds": 5
+      }
+    },
+    "LOMO": {
+      "cond_only": {
+        "auc_mean": 0.5,
+        "auc_std": 0.0,
+        "n_folds": 6
+      },
+      "static_only": {
+        "auc_mean": 0.4753814275505886,
+        "auc_std": 0.1258221839556089,
+        "n_folds": 6
+      },
+      "early_only": {
+        "auc_mean": 0.9638406187644512,
+        "auc_std": 0.03172356670777363,
+        "n_folds": 6
+      },
+      "full_logistic": {
+        "auc_mean": 0.9525387212368983,
+        "auc_std": 0.03793719324773871,
+        "n_folds": 6
+      },
+      "gru": {
+        "auc_mean": 0.9456325314425532,
+        "auc_std": 0.046503457010254316,
+        "n_folds": 6
+      }
+    },
+    "LOBO": {
+      "cond_only": {
+        "auc_mean": 0.5,
+        "auc_std": 0.0,
+        "n_folds": 24
+      },
+      "static_only": {
+        "auc_mean": 0.9352033431809778,
+        "auc_std": 0.10039124966005233,
+        "n_folds": 24
+      },
+      "early_only": {
+        "auc_mean": 0.9515897555825598,
+        "auc_std": 0.07344482089446619,
+        "n_folds": 24
+      },
+      "full_logistic": {
+        "auc_mean": 0.9707991281031858,
+        "auc_std": 0.04594373769923752,
+        "n_folds": 24
+      },
+      "gru": {
+        "auc_mean": 0.9709348275504456,
+        "auc_std": 0.04438906093556703,
+        "n_folds": 24
+      }
+    }
+  }
+}

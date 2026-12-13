@@ -1,0 +1,27 @@
+{
+  "n": 5560,
+  "by_scope": {
+    "all": {
+      "with_atten": 5.159010600706714,
+      "without": 6.155600722673894,
+      "n_with": 1132,
+      "n_without": 4428
+    },
+    "severe (F,G)": {
+      "with_atten": 4.133738601823708,
+      "without": 6.658031088082901,
+      "n_with": 329,
+      "n_without": 1351
+    },
+    "qwen3-8b severe": {
+      "with_atten": 3.9711538461538463,
+      "without": 3.8863636363636362,
+      "n_with": 312,
+      "n_without": 528
+    }
+  },
+  "atten_rate": {
+    "qwensmall": 0.37142857142857144,
+    "grok": 0.015267175572519083
+  }
+}

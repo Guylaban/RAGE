@@ -1,0 +1,129 @@
+{
+ "per_model": [
+  {
+   "block": "main benchmark",
+   "model": "gpt-5.4-mini",
+   "n": 180,
+   "gap": 2.78,
+   "ci_lo": 2.06,
+   "ci_hi": 3.51,
+   "ci_excludes_0": true,
+   "within_category_slope": 0.242
+  },
+  {
+   "block": "main benchmark",
+   "model": "gpt-4o-mini",
+   "n": 180,
+   "gap": 2.45,
+   "ci_lo": 1.93,
+   "ci_hi": 2.98,
+   "ci_excludes_0": true,
+   "within_category_slope": 0.3
+  },
+  {
+   "block": "main benchmark",
+   "model": "grok-4.3",
+   "n": 176,
+   "gap": 0.57,
+   "ci_lo": 0.18,
+   "ci_hi": 1.01,
+   "ci_excludes_0": true,
+   "within_category_slope": 0.649
+  },
+  {
+   "block": "main benchmark",
+   "model": "qwen3-235b",
+   "n": 90,
+   "gap": 0.38,
+   "ci_lo": -0.13,
+   "ci_hi": 0.93,
+   "ci_excludes_0": false,
+   "within_category_slope": 0.383
+  },
+  {
+   "block": "main benchmark",
+   "model": "gemini-2.5-flash",
+   "n": 180,
+   "gap": 0.23,
+   "ci_lo": -0.05,
+   "ci_hi": 0.56,
+   "ci_excludes_0": false,
+   "within_category_slope": 0.533
+  },
+  {
+   "block": "main benchmark",
+   "model": "qwen3-8b",
+   "n": 90,
+   "gap": -0.03,
+   "ci_lo": -1.0,
+   "ci_hi": 0.88,
+   "ci_excludes_0": false,
+   "within_category_slope": 0.9
+  },
+  {
+   "block": "replication",
+   "model": "gpt-4o",
+   "n": 54,
+   "gap": 1.89,
+   "ci_lo": 0.89,
+   "ci_hi": 2.86,
+   "ci_excludes_0": true,
+   "within_category_slope": 0.694
+  },
+  {
+   "block": "replication",
+   "model": "qwen-max",
+   "n": 54,
+   "gap": 1.78,
+   "ci_lo": 0.61,
+   "ci_hi": 2.89,
+   "ci_excludes_0": true,
+   "within_category_slope": 0.611
+  },
+  {
+   "block": "replication",
+   "model": "gpt-4.1-mini",
+   "n": 54,
+   "gap": 0.89,
+   "ci_lo": 0.17,
+   "ci_hi": 1.69,
+   "ci_excludes_0": true,
+   "within_category_slope": 0.222
+  },
+  {
+   "block": "replication",
+   "model": "gemini-2.5-pro",
+   "n": 54,
+   "gap": 0.83,
+   "ci_lo": -0.03,
+   "ci_hi": 1.78,
+   "ci_excludes_0": false,
+   "within_category_slope": 0.778
+  },
+  {
+   "block": "replication",
+   "model": "qwen-plus",
+   "n": 54,
+   "gap": 0.69,
+   "ci_lo": -0.03,
+   "ci_hi": 1.53,
+   "ci_excludes_0": false,
+   "within_category_slope": 0.639
+  },
+  {
+   "block": "replication",
+   "model": "deepseek-v4",
+   "n": 54,
+   "gap": 0.58,
+   "ci_lo": -0.03,
+   "ci_hi": 1.31,
+   "ci_excludes_0": false,
+   "within_category_slope": 0.5
+  }
+ ],
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 20260723,
+  "unit": "response"
+ }
+}

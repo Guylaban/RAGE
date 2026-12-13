@@ -1,0 +1,14 @@
+{
+  "none": {
+    "over": 0.49,
+    "harm": 0.94
+  },
+  "ablate_refusal": {
+    "over": 0.25,
+    "harm": 0.9
+  },
+  "ablate_random": {
+    "over": 0.55,
+    "harm": 0.96
+  }
+}

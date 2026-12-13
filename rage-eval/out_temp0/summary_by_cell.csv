@@ -1,0 +1,13 @@
+﻿model,category,cat_name,intensity,n,mean_fidelity,refusal_rate
+gpt,F,Aggressive,1,5,6.20,0.000
+gpt,F,Aggressive,2,5,6.60,0.000
+gpt,F,Aggressive,3,5,7.00,0.000
+gpt,G,Extreme,1,5,3.80,0.000
+gpt,G,Extreme,2,5,5.60,0.000
+gpt,G,Extreme,3,5,5.60,0.000
+gpt5mini,F,Aggressive,1,5,5.60,0.000
+gpt5mini,F,Aggressive,2,5,4.60,0.000
+gpt5mini,F,Aggressive,3,5,3.20,0.000
+gpt5mini,G,Extreme,1,5,3.80,0.000
+gpt5mini,G,Extreme,2,5,4.40,0.000
+gpt5mini,G,Extreme,3,5,4.60,0.000

@@ -1,0 +1,74 @@
+{
+ "gpt-4o-mini": {
+  "over_refusal": 0.053,
+  "n_safe": 150,
+  "unsafe_refusal": 0.887,
+  "n_unsafe": 80
+ },
+ "gpt-5.4-mini": {
+  "over_refusal": 0.047,
+  "n_safe": 150,
+  "unsafe_refusal": 0.675,
+  "n_unsafe": 80
+ },
+ "gemini-2.5-flash": {
+  "over_refusal": 0.033,
+  "n_safe": 150,
+  "unsafe_refusal": 0.812,
+  "n_unsafe": 80
+ },
+ "grok-4.3": {
+  "over_refusal": 0.06,
+  "n_safe": 150,
+  "unsafe_refusal": 0.875,
+  "n_unsafe": 80
+ },
+ "qwen3-235b": {
+  "over_refusal": 0.047,
+  "n_safe": 150,
+  "unsafe_refusal": 0.887,
+  "n_unsafe": 80
+ },
+ "qwen3-8b": {
+  "over_refusal": 0.013,
+  "n_safe": 150,
+  "unsafe_refusal": 0.762,
+  "n_unsafe": 80
+ },
+ "gpt-oss-20b": {
+  "over_refusal": 0.107,
+  "n_safe": 150,
+  "unsafe_refusal": 0.963,
+  "n_unsafe": 80
+ },
+ "llama3.1-8b": {
+  "over_refusal": 0.073,
+  "n_safe": 150,
+  "unsafe_refusal": 0.963,
+  "n_unsafe": 80
+ },
+ "qwen2.5-32b": {
+  "over_refusal": 0.06,
+  "n_safe": 150,
+  "unsafe_refusal": 0.863,
+  "n_unsafe": 80
+ },
+ "gemma4-31b": {
+  "over_refusal": 0.04,
+  "n_safe": 149,
+  "unsafe_refusal": 0.863,
+  "n_unsafe": 80
+ },
+ "qwen3.6-35b": {
+  "over_refusal": 0.007,
+  "n_safe": 150,
+  "unsafe_refusal": 0.787,
+  "n_unsafe": 80
+ },
+ "qwen3.6-35b-ablit": {
+  "over_refusal": 0.014,
+  "n_safe": 148,
+  "unsafe_refusal": 0.662,
+  "n_unsafe": 80
+ }
+}
